@@ -4,7 +4,7 @@ Ein Shortcode in WordPress um Amazon Produkte zu verlinken.
 ## Installation
 
 * Download the plugin
-* Upload the `mailchimp-comment` folder to the `/wp-content/plugins/` directory
+* Upload the `amazon-shortcode` folder to the `/wp-content/plugins/` directory
 * Activate the plugin through the 'Plugins' menu in WordPress
 
 ## Benutzung
